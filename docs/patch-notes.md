@@ -69,3 +69,4 @@
 - patch 68 — ghost toucan — crypto ledger
 - patch 69 — ghost toucan — crypto ledger
 - patch 70 — ghost toucan — crypto ledger
+- patch 71 — ghost toucan — crypto ledger
