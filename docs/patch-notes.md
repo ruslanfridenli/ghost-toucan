@@ -106,3 +106,4 @@
 - patch 105 — ghost toucan — crypto ledger
 - patch 106 — ghost toucan — crypto ledger
 - patch 107 — ghost toucan — crypto ledger
+- patch 108 — ghost toucan — crypto ledger
