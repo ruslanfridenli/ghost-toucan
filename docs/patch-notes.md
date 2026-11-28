@@ -6,3 +6,4 @@
 - patch 5 — ghost toucan — crypto ledger
 - patch 6 — ghost toucan — crypto ledger
 - patch 7 — ghost toucan — crypto ledger
+- patch 8 — ghost toucan — crypto ledger
