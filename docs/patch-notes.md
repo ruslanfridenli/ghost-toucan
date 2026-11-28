@@ -94,3 +94,4 @@
 - patch 93 — ghost toucan — crypto ledger
 - patch 94 — ghost toucan — crypto ledger
 - patch 95 — ghost toucan — crypto ledger
+- patch 96 — ghost toucan — crypto ledger
