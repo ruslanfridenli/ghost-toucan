@@ -78,3 +78,4 @@
 - patch 77 — ghost toucan — crypto ledger
 - patch 78 — ghost toucan — crypto ledger
 - patch 79 — ghost toucan — crypto ledger
+- patch 80 — ghost toucan — crypto ledger
