@@ -22,3 +22,4 @@
 - patch 21 — ghost toucan — crypto ledger
 - patch 22 — ghost toucan — crypto ledger
 - patch 23 — ghost toucan — crypto ledger
+- patch 24 — ghost toucan — crypto ledger
