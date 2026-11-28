@@ -30,3 +30,4 @@
 - patch 29 — ghost toucan — crypto ledger
 - patch 30 — ghost toucan — crypto ledger
 - patch 31 — ghost toucan — crypto ledger
+- patch 32 — ghost toucan — crypto ledger
