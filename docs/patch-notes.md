@@ -47,3 +47,4 @@
 - patch 46 — ghost toucan — crypto ledger
 - patch 47 — ghost toucan — crypto ledger
 - patch 48 — ghost toucan — crypto ledger
+- patch 49 — ghost toucan — crypto ledger
